@@ -39,16 +39,17 @@ public class LearnSpringOrmApplication  implements CommandLineRunner {
 //	List<User> users = 	userService.getAllUsers();
 //	logger.info("users size is {} ", users.size());
 //	logger.info("users : {}", users);
-
-		//
-		User user = new User();
-		user.setName("Abhishek kumar jHa");
-		user.setAge(29);
-		user.setCity("Bangalore");
-		User updatedUser = userService.updateUser(user, 102);
-		logger.info("updated user : {}", updatedUser);
-
-		userService.deleteUser(102);
+		// update the user
+//		User user = new User();
+//		user.setName("Abhishek kumar jHa");
+//		user.setAge(29);
+//		user.setCity("Bangalore");
+//
+//		delte the user
+//		User updatedUser = userService.updateUser(user, 102);
+//		logger.info("updated user : {}", updatedUser);
+//
+//		userService.deleteUser(102);
 
 
 
